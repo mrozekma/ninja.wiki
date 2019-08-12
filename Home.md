@@ -5,6 +5,12 @@ Ninja is a self-contained serverless web-based data analysis tool.
 * Web-based: Ninja is a single-page web application. All the data processing is done via Javascript.
 * Data analysis tool: Check out the [tools](Tools) for an idea of the intended use cases, or watch the [following demo](#short-demo).
 
+![Netlify Status](https://api.netlify.com/api/v1/badges/8e7181f0-d205-4495-880c-dd469f1879fa/deploy-status)
+
+A current version of Ninja is hosted by [Netlify](https://www.netlify.com/) at https://ninja.mrozekma.com/.
+
+The self-contained version is at https://ninja.mrozekma.com/ninja.html; you can save this file to disk to have a local copy of Ninja.
+
 # Short Demo
 
 [![Youtube video](https://img.youtube.com/vi/pAvc2g23dwk/0.jpg)](https://www.youtube.com/watch?v=pAvc2g23dwk)
