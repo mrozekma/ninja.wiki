@@ -1,6 +1,6 @@
 Ninja is a self-contained serverless web-based data analysis tool.
 
-* Self-contained: The entire project can be built as a [single portable HTML file](Build#self-contained).
+* Self-contained: The entire project can be built as a [single portable HTML file](Build#self-contained-build).
 * Serverless: All the operations run on the local client; there's no need for a separate server or any external communication. These first two points together mean it's very easy to run Ninja on a machine with no internet connection.
 * Web-based: Ninja is a single-page web application. All the data processing is done via Javascript.
 * Data analysis tool: Check out the [tools](Tools) for an idea of the intended use cases, or watch this [short demo video](https://www.youtube.com/watch?v=pAvc2g23dwk).
