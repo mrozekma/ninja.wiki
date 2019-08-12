@@ -64,7 +64,7 @@ The top menu bar has the following options:
 
 * **New**: Clear the current script.
 * **Open**: Open a saved script. This can be retrieved from a browser cookie, a file on disk, or a pasted string.
-* **Save**: Save the current script, either as a cookie or as a file on disk.
+* **Save**: Save the current script, either as a cookie or as a file on disk. Note that these saves may not be compatible with future versions of Ninja.
 * **Share**: Copy a link to the current script to the clipboard.
 * **Run**: Run the current script. Scripts are run automatically whenever a value changes, so this should never be necessary, but it will force every tool to re-run.
 * **Settings**: Open the [settings](Settings) dialog.
