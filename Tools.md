@@ -88,6 +88,19 @@ Parse a string using a regular expression and output the capture groups.
 | pat | in | string | Regular expression
 | out | out | string[] | The capture groups specified in `pat` and matched from `in`
 
+### Template
+
+```ts
+(expr: string, args...: string[]): string
+```
+
+Return the input string with variables filled in. The variables are either of the form `$foo` or `${foo}`; these will automatically become string inputs to the tool. For example, the expression `https://www.${site}.com/$page` will result in a tool with two string inputs, `$site` and `$page`. Setting these to `google` and `search` respectively will result in the output `https://www.google.com/search`.
+
+| Field | Direction | Type | Description |
+|---|---|---|---|
+| expr | in | string | String template to fill in
+| out | out | string | Interpolated string
+
 ### Base64
 
 ```ts
